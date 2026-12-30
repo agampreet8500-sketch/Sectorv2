@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+daily_prices.csv
+output/
+*.xlsx

@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy
+yfinance
+pytest
+openpyxl
+streamlit>=1.55
+scikit-learn
+
+altair>=5
